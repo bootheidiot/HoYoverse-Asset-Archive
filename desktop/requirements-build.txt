@@ -1,0 +1,4 @@
+# Everything needed to build SpineWall.exe: build_exe.bat installs this file for you.
+-r requirements.txt
+pyinstaller>=6.0     # builds the exe (a build tool only; nothing of it ships in your app)
+pip-licenses>=4.0    # writes the license texts of the bundled Python packages next to the exe

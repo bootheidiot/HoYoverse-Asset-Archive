@@ -1,0 +1,42 @@
+{
+ "manifest_version": 3,
+ "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAraf94vTaBAD88R6kfCU930QDImikByBZv1H1HVbmhp+V0y5Ss2jo/yS5Mze6VteVWDcwVxX+qo1JWTcF7zCbbQx1LR/llPw2Hhy0YAwUdyeV6+K2T3ZsgED59IKgRYY/kgSz4w+WB/uwvsK+05ypVqJvuSCVxXukeP0SRxz60VMHUpAzcJQgbGZ3ktV2itU5NLzxduu9FONnyd0oD3vGY4z+bxEjQSaL6NZK34vN/jXwmyUv9q5Yh/7A14Ple7qj9lUi58m53w1SziVnjeIPe0UqCTnqNZE5RFwQgEfaYnD8DrWsnoruOdIQeiB+eYAlcTpzPhvGH8EcfQU5PGyGhwIDAQAB",
+ "name": "Web Archiver",
+ "version": "1.0",
+ "description": "Records a website's assets and Spine animations. Edit and export them in Spine Studio, or browse image, video and audio assets.",
+ "permissions": [
+  "webRequest",
+  "tabs",
+  "scripting",
+  "sidePanel",
+  "unlimitedStorage",
+  "nativeMessaging"
+ ],
+ "host_permissions": [
+  "<all_urls>"
+ ],
+ "background": {
+  "service_worker": "background.js"
+ },
+ "side_panel": {
+  "default_path": "panel.html"
+ },
+ "action": {
+  "default_title": "Web Archiver",
+  "default_icon": {
+   "16": "icons/icon-16.png",
+   "32": "icons/icon-32.png",
+   "48": "icons/icon-48.png",
+   "128": "icons/icon-128.png"
+  }
+ },
+ "content_security_policy": {
+  "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+ },
+ "icons": {
+  "16": "icons/icon-16.png",
+  "32": "icons/icon-32.png",
+  "48": "icons/icon-48.png",
+  "128": "icons/icon-128.png"
+ }
+}
